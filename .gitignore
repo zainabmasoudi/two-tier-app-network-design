@@ -1,0 +1,26 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+*.tfvars
+*.tfvars.json
+
+ .terraform.lock.hcl
+
+*.pem
+*.key
+*.pub
+*.p12
+
+.env
+.env.*
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
